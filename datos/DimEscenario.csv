@@ -1,0 +1,4 @@
+﻿EscenarioID,Escenario,MultiplicadorPrevalencia,Naturaleza
+1,Reducción relativa,0.8,Escenario condicionado
+2,Referencia,1.0,Escenario condicionado
+3,Incremento relativo,1.2,Escenario condicionado

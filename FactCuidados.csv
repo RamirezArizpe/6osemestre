@@ -1,0 +1,273 @@
+﻿Indicador,MuestraValida,MuestraPositiva,NumeradorPonderado,DenominadorPonderado,PrevalenciaPorcentual,NEfectivoKish,Anio,EncuestaID,Fuente,GrupoEtario,Sexo,RutaCuestionario,Universo,SexoID,SegmentoMayorID
+DificultadSevera,73,72,388470.0,398859.0,97.39532015072996,38.686495092853484,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas mayores con respuesta válida,1,1
+AutocuidadoSevero,73,10,27719.0,398859.0,6.949573658861903,38.686495092853484,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas mayores con respuesta válida,1,1
+Imposibilidad,73,10,38070.0,398859.0,9.544726331861636,38.686495092853484,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas mayores con respuesta válida,1,1
+RecibeCuidadoHogar,73,25,126068.0,398859.0,31.607159422251975,38.686495092853484,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas mayores con respuesta válida,1,1
+RecibeCuidadoOtroHogar,73,13,48910.0,398859.0,12.26247872055037,38.686495092853484,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas mayores con respuesta válida,1,1
+RecibeCuidadosHogares,73,31,148282.0,398859.0,37.17654609774381,38.686495092853484,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas mayores con respuesta válida,1,1
+SinCuidadosReportadosHogares,73,42,250577.0,398859.0,62.82345390225619,38.686495092853484,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas mayores con respuesta válida,1,1
+HogarUnipersonal,73,5,17091.0,398859.0,4.284972885154905,38.686495092853484,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas mayores con respuesta válida,1,1
+NecesidadAdicional,73,15,84856.0,398859.0,21.27468604193462,38.686495092853484,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas mayores con respuesta válida,1,1
+NecesidadAdicionalConCuidados,73,8,41691.0,398859.0,10.452565944356277,38.686495092853484,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas mayores con respuesta válida,1,1
+NecesidadAdicionalSinCuidados,73,7,43165.0,398859.0,10.822120097578342,38.686495092853484,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas mayores con respuesta válida,1,1
+PagoCuidadoExterno,13,0,0.0,48910.0,0.0,10.912568913247428,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas con cuidados de otro hogar,1,1
+ApoyoEnfermeria,15,9,53345.0,84856.0,62.86532478551899,13.183832894049884,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas con necesidad adicional,1,1
+ApoyoOtroHogar,15,9,45014.0,84856.0,53.047515791458466,13.183832894049884,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas con necesidad adicional,1,1
+MayorApoyoHogar,15,10,49504.0,84856.0,58.33883284623362,13.183832894049884,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas con necesidad adicional,1,1
+ResidenciaPermanente,15,1,8135.0,84856.0,9.586829452248514,13.183832894049884,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas con necesidad adicional,1,1
+ResidenciaDia,15,3,20294.0,84856.0,23.915810313943624,13.183832894049884,2022,1,ENASIC,60–69,Hombres,Discapacidad,Personas con necesidad adicional,1,1
+DificultadSevera,740,0,0.0,4820801.0,0.0,385.1883928307427,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas mayores con respuesta válida,1,1
+AutocuidadoSevero,740,0,0.0,4820801.0,0.0,385.1883928307427,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas mayores con respuesta válida,1,1
+Imposibilidad,740,0,0.0,4820801.0,0.0,385.1883928307427,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas mayores con respuesta válida,1,1
+RecibeCuidadoHogar,740,69,530718.0,4820801.0,11.00891739775195,385.1883928307427,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas mayores con respuesta válida,1,1
+RecibeCuidadoOtroHogar,740,18,125870.0,4820801.0,2.6109768895252055,385.1883928307427,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas mayores con respuesta válida,1,1
+RecibeCuidadosHogares,740,80,616722.0,4820801.0,12.792936277602,385.1883928307427,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas mayores con respuesta válida,1,1
+SinCuidadosReportadosHogares,740,660,4204079.0,4820801.0,87.207063722398,385.1883928307427,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas mayores con respuesta válida,1,1
+HogarUnipersonal,740,79,526891.0,4820801.0,10.92953224993108,385.1883928307427,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas mayores con respuesta válida,1,1
+NecesidadAdicional,740,17,116232.0,4820801.0,2.411051607398853,385.1883928307427,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas mayores con respuesta válida,1,1
+NecesidadAdicionalConCuidados,740,5,46639.0,4820801.0,0.9674533339998893,385.1883928307427,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas mayores con respuesta válida,1,1
+NecesidadAdicionalSinCuidados,740,12,69593.0,4820801.0,1.443598273398964,385.1883928307427,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas mayores con respuesta válida,1,1
+PagoCuidadoExterno,18,0,0.0,125870.0,0.0,7.908156731029243,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas con cuidados de otro hogar,1,1
+ApoyoEnfermeria,16,7,27079.0,114946.0,23.558018547839854,7.8845549121284595,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas con necesidad adicional,1,1
+ApoyoOtroHogar,17,5,25953.0,116232.0,22.328618624819327,8.054015958489577,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas con necesidad adicional,1,1
+MayorApoyoHogar,16,7,48381.0,114812.0,42.13932341567084,7.867885026524101,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas con necesidad adicional,1,1
+ResidenciaPermanente,16,1,1286.0,114946.0,1.118786212656378,7.8845549121284595,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas con necesidad adicional,1,1
+ResidenciaDia,17,3,5605.0,116232.0,4.82225204762888,8.054015958489577,2022,1,ENASIC,60–69,Hombres,Personas mayores,Personas con necesidad adicional,1,1
+DificultadSevera,99,96,540331.0,554304.0,97.47918109918024,51.01456151994067,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,1
+AutocuidadoSevero,99,17,117415.0,554304.0,21.18241975522457,51.01456151994067,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,1
+Imposibilidad,99,13,97939.0,554304.0,17.668824327444867,51.01456151994067,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,1
+RecibeCuidadoHogar,99,41,210697.0,554304.0,38.01109138667591,51.01456151994067,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,1
+RecibeCuidadoOtroHogar,99,30,166173.0,554304.0,29.978675961205404,51.01456151994067,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,1
+RecibeCuidadosHogares,99,56,301321.0,554304.0,54.360242754878186,51.01456151994067,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,1
+SinCuidadosReportadosHogares,99,43,252983.0,554304.0,45.63975724512181,51.01456151994067,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,1
+HogarUnipersonal,99,12,87789.0,554304.0,15.83769916868722,51.01456151994067,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,1
+NecesidadAdicional,99,38,230963.0,554304.0,41.667207885925414,51.01456151994067,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,1
+NecesidadAdicionalConCuidados,99,24,146724.0,554304.0,26.46995150675442,51.01456151994067,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,1
+NecesidadAdicionalSinCuidados,99,14,84239.0,554304.0,15.197256379170994,51.01456151994067,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,1
+PagoCuidadoExterno,29,0,0.0,164551.0,0.0,15.628394388627186,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas con cuidados de otro hogar,2,1
+ApoyoEnfermeria,38,21,107778.0,230963.0,46.66461727636028,22.98238520161578,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas con necesidad adicional,2,1
+ApoyoOtroHogar,38,23,139098.0,230963.0,60.2252308811368,22.98238520161578,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas con necesidad adicional,2,1
+MayorApoyoHogar,38,25,162777.0,230963.0,70.47752237371354,22.98238520161578,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas con necesidad adicional,2,1
+ResidenciaPermanente,38,3,12786.0,230963.0,5.53595164593463,22.98238520161578,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas con necesidad adicional,2,1
+ResidenciaDia,38,6,24969.0,230963.0,10.810822512696838,22.98238520161578,2022,1,ENASIC,60–69,Mujeres,Discapacidad,Personas con necesidad adicional,2,1
+DificultadSevera,892,0,0.0,5995676.0,0.0,473.7053470094303,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,1
+AutocuidadoSevero,892,0,0.0,5995676.0,0.0,473.7053470094303,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,1
+Imposibilidad,892,0,0.0,5995676.0,0.0,473.7053470094303,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,1
+RecibeCuidadoHogar,892,83,570937.0,5995676.0,9.52247920001014,473.7053470094303,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,1
+RecibeCuidadoOtroHogar,892,64,318384.0,5995676.0,5.310226903521804,473.7053470094303,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,1
+RecibeCuidadosHogares,892,130,834934.0,5995676.0,13.925602384118156,473.7053470094303,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,1
+SinCuidadosReportadosHogares,892,762,5160742.0,5995676.0,86.07439761588185,473.7053470094303,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,1
+HogarUnipersonal,892,110,693773.0,5995676.0,11.571222327557393,473.7053470094303,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,1
+NecesidadAdicional,892,34,208515.0,5995676.0,3.4777563030423924,473.7053470094303,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,1
+NecesidadAdicionalConCuidados,892,4,20049.0,5995676.0,0.3343909844361169,473.7053470094303,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,1
+NecesidadAdicionalSinCuidados,892,30,188466.0,5995676.0,3.1433653186062753,473.7053470094303,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,1
+PagoCuidadoExterno,64,2,6078.0,318384.0,1.9090155284185135,40.496522854440215,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas con cuidados de otro hogar,2,1
+ApoyoEnfermeria,34,14,85844.0,208515.0,41.16922043977652,22.316971255129047,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas con necesidad adicional,2,1
+ApoyoOtroHogar,34,14,78119.0,208515.0,37.46445099872911,22.316971255129047,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas con necesidad adicional,2,1
+MayorApoyoHogar,33,16,88057.0,199580.0,44.12115442429101,21.318962874557524,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas con necesidad adicional,2,1
+ResidenciaPermanente,34,1,4826.0,208515.0,2.3144617893197132,22.316971255129047,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas con necesidad adicional,2,1
+ResidenciaDia,34,3,17273.0,208515.0,8.283816512001534,22.316971255129047,2022,1,ENASIC,60–69,Mujeres,Personas mayores,Personas con necesidad adicional,2,1
+DificultadSevera,81,80,377889.0,381258.0,99.11634641109171,40.96366624445419,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas mayores con respuesta válida,1,2
+AutocuidadoSevero,81,15,87752.0,381258.0,23.01643506496913,40.96366624445419,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas mayores con respuesta válida,1,2
+Imposibilidad,81,12,67502.0,381258.0,17.705071106704644,40.96366624445419,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas mayores con respuesta válida,1,2
+RecibeCuidadoHogar,81,28,147214.0,381258.0,38.612697963059134,40.96366624445419,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas mayores con respuesta válida,1,2
+RecibeCuidadoOtroHogar,81,17,68932.0,381258.0,18.080145203510483,40.96366624445419,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas mayores con respuesta válida,1,2
+RecibeCuidadosHogares,81,38,174123.0,381258.0,45.67064822246353,40.96366624445419,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas mayores con respuesta válida,1,2
+SinCuidadosReportadosHogares,81,43,207135.0,381258.0,54.32935177753647,40.96366624445419,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas mayores con respuesta válida,1,2
+HogarUnipersonal,81,11,41888.0,381258.0,10.986785851050994,40.96366624445419,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas mayores con respuesta válida,1,2
+NecesidadAdicional,81,27,108280.0,381258.0,28.40071552596929,40.96366624445419,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas mayores con respuesta válida,1,2
+NecesidadAdicionalConCuidados,81,17,63766.0,381258.0,16.725157242602123,40.96366624445419,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas mayores con respuesta válida,1,2
+NecesidadAdicionalSinCuidados,81,10,44514.0,381258.0,11.675558283367168,40.96366624445419,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas mayores con respuesta válida,1,2
+PagoCuidadoExterno,17,0,0.0,68932.0,0.0,8.337704468873685,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas con cuidados de otro hogar,1,2
+ApoyoEnfermeria,27,16,69878.0,108280.0,64.53454008127078,19.098968814270247,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas con necesidad adicional,1,2
+ApoyoOtroHogar,27,13,42558.0,108280.0,39.30365718507573,19.098968814270247,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas con necesidad adicional,1,2
+MayorApoyoHogar,24,15,61517.0,97238.0,63.26436166930623,16.87277262748625,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas con necesidad adicional,1,2
+ResidenciaPermanente,26,0,0.0,104826.0,0.0,18.25469334171262,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas con necesidad adicional,1,2
+ResidenciaDia,26,2,14996.0,104826.0,14.305611203327418,18.25469334171262,2022,1,ENASIC,70–79,Hombres,Discapacidad,Personas con necesidad adicional,1,2
+DificultadSevera,358,0,0.0,2336006.0,0.0,200.10009788075268,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas mayores con respuesta válida,1,2
+AutocuidadoSevero,358,0,0.0,2336006.0,0.0,200.10009788075268,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas mayores con respuesta válida,1,2
+Imposibilidad,358,0,0.0,2336006.0,0.0,200.10009788075268,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas mayores con respuesta válida,1,2
+RecibeCuidadoHogar,358,44,319732.0,2336006.0,13.687122378966492,200.10009788075268,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas mayores con respuesta válida,1,2
+RecibeCuidadoOtroHogar,358,20,154293.0,2336006.0,6.6049915967681585,200.10009788075268,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas mayores con respuesta válida,1,2
+RecibeCuidadosHogares,358,63,470904.0,2336006.0,20.158509866841097,200.10009788075268,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas mayores con respuesta válida,1,2
+SinCuidadosReportadosHogares,358,295,1865102.0,2336006.0,79.84149013315891,200.10009788075268,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas mayores con respuesta válida,1,2
+HogarUnipersonal,358,48,324238.0,2336006.0,13.88001571913771,200.10009788075268,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas mayores con respuesta válida,1,2
+NecesidadAdicional,358,14,49259.0,2336006.0,2.108684652351064,200.10009788075268,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas mayores con respuesta válida,1,2
+NecesidadAdicionalConCuidados,358,8,31840.0,2336006.0,1.3630101977477798,200.10009788075268,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas mayores con respuesta válida,1,2
+NecesidadAdicionalSinCuidados,358,6,17419.0,2336006.0,0.7456744546032844,200.10009788075268,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas mayores con respuesta válida,1,2
+PagoCuidadoExterno,20,0,0.0,154293.0,0.0,10.513213071611679,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas con cuidados de otro hogar,1,2
+ApoyoEnfermeria,14,6,25035.0,49259.0,50.82319982135244,12.773243082769968,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas con necesidad adicional,1,2
+ApoyoOtroHogar,14,7,27089.0,49259.0,54.992996203739416,12.773243082769968,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas con necesidad adicional,1,2
+MayorApoyoHogar,13,5,17140.0,46370.0,36.963554021996984,11.839065713577316,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas con necesidad adicional,1,2
+ResidenciaPermanente,14,2,6147.0,49259.0,12.478937859071438,12.773243082769968,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas con necesidad adicional,1,2
+ResidenciaDia,14,2,10267.0,49259.0,20.84289165431698,12.773243082769968,2022,1,ENASIC,70–79,Hombres,Personas mayores,Personas con necesidad adicional,1,2
+DificultadSevera,123,116,639273.0,668258.0,95.66260336576592,75.9636896374831,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,2
+AutocuidadoSevero,123,23,113436.0,668258.0,16.974880959150507,75.9636896374831,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,2
+Imposibilidad,123,21,106982.0,668258.0,16.0090863109757,75.9636896374831,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,2
+RecibeCuidadoHogar,123,62,311877.0,668258.0,46.67014835587453,75.9636896374831,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,2
+RecibeCuidadoOtroHogar,123,38,189431.0,668258.0,28.346985745026622,75.9636896374831,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,2
+RecibeCuidadosHogares,123,78,397382.0,668258.0,59.465356194763096,75.9636896374831,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,2
+SinCuidadosReportadosHogares,123,45,270876.0,668258.0,40.5346438052369,75.9636896374831,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,2
+HogarUnipersonal,123,14,104174.0,668258.0,15.588889321190319,75.9636896374831,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,2
+NecesidadAdicional,123,42,203468.0,668258.0,30.447521765545645,75.9636896374831,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,2
+NecesidadAdicionalConCuidados,123,33,154108.0,668258.0,23.061153027722824,75.9636896374831,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,2
+NecesidadAdicionalSinCuidados,123,9,49360.0,668258.0,7.386368737822817,75.9636896374831,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,2
+PagoCuidadoExterno,37,1,3052.0,185458.0,1.6456556201404091,23.450670065882623,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas con cuidados de otro hogar,2,2
+ApoyoEnfermeria,41,24,122964.0,200579.0,61.30452340474327,25.638585379215645,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas con necesidad adicional,2,2
+ApoyoOtroHogar,42,24,109300.0,203468.0,53.71852084848723,26.242882723788448,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas con necesidad adicional,2,2
+MayorApoyoHogar,42,32,156275.0,203468.0,76.80568934672775,26.242882723788448,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas con necesidad adicional,2,2
+ResidenciaPermanente,42,4,20966.0,203468.0,10.3043230385122,26.242882723788448,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas con necesidad adicional,2,2
+ResidenciaDia,42,10,61830.0,203468.0,30.3880708514361,26.242882723788448,2022,1,ENASIC,70–79,Mujeres,Discapacidad,Personas con necesidad adicional,2,2
+DificultadSevera,373,0,0.0,2174863.0,0.0,215.7216420414155,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,2
+AutocuidadoSevero,373,0,0.0,2174863.0,0.0,215.7216420414155,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,2
+Imposibilidad,373,0,0.0,2174863.0,0.0,215.7216420414155,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,2
+RecibeCuidadoHogar,373,77,460795.0,2174863.0,21.187311568590758,215.7216420414155,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,2
+RecibeCuidadoOtroHogar,373,67,335035.0,2174863.0,15.404878376247147,215.7216420414155,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,2
+RecibeCuidadosHogares,373,121,691438.0,2174863.0,31.792255420226468,215.7216420414155,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,2
+SinCuidadosReportadosHogares,373,252,1483425.0,2174863.0,68.20774457977353,215.7216420414155,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,2
+HogarUnipersonal,373,68,324232.0,2174863.0,14.908157433364769,215.7216420414155,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,2
+NecesidadAdicional,373,26,113667.0,2174863.0,5.226398168528316,215.7216420414155,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,2
+NecesidadAdicionalConCuidados,373,15,68609.0,2174863.0,3.154635487384723,215.7216420414155,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,2
+NecesidadAdicionalSinCuidados,373,11,45058.0,2174863.0,2.071762681143594,215.7216420414155,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,2
+PagoCuidadoExterno,66,4,23141.0,327665.0,7.062396044740818,39.852416191703256,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas con cuidados de otro hogar,2,2
+ApoyoEnfermeria,26,12,59968.0,113667.0,52.757616546579044,21.132031576274432,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas con necesidad adicional,2,2
+ApoyoOtroHogar,26,17,75141.0,113667.0,66.10625775290981,21.132031576274432,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas con necesidad adicional,2,2
+MayorApoyoHogar,23,11,56849.0,102208.0,55.62089073262367,18.735903629794755,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas con necesidad adicional,2,2
+ResidenciaPermanente,26,1,7083.0,113667.0,6.231360025337169,21.132031576274432,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas con necesidad adicional,2,2
+ResidenciaDia,26,7,30205.0,113667.0,26.573235855613326,21.132031576274432,2022,1,ENASIC,70–79,Mujeres,Personas mayores,Personas con necesidad adicional,2,2
+DificultadSevera,49,48,249245.0,251343.0,99.16528409384784,34.824119003181565,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas mayores con respuesta válida,1,3
+AutocuidadoSevero,49,17,77459.0,251343.0,30.818045459790007,34.824119003181565,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas mayores con respuesta válida,1,3
+Imposibilidad,49,15,67326.0,251343.0,26.78650290638689,34.824119003181565,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas mayores con respuesta válida,1,3
+RecibeCuidadoHogar,49,33,143824.0,251343.0,57.222202329088134,34.824119003181565,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas mayores con respuesta válida,1,3
+RecibeCuidadoOtroHogar,49,17,74548.0,251343.0,29.659867193436856,34.824119003181565,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas mayores con respuesta válida,1,3
+RecibeCuidadosHogares,49,39,181126.0,251343.0,72.06327608089344,34.824119003181565,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas mayores con respuesta válida,1,3
+SinCuidadosReportadosHogares,49,10,70217.0,251343.0,27.93672391910656,34.824119003181565,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas mayores con respuesta válida,1,3
+HogarUnipersonal,49,4,31223.0,251343.0,12.42246650990877,34.824119003181565,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas mayores con respuesta válida,1,3
+NecesidadAdicional,49,14,64562.0,251343.0,25.686810454239822,34.824119003181565,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas mayores con respuesta válida,1,3
+NecesidadAdicionalConCuidados,49,13,59443.0,251343.0,23.650151386750377,34.824119003181565,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas mayores con respuesta válida,1,3
+NecesidadAdicionalSinCuidados,49,1,5119.0,251343.0,2.0366590674894467,34.824119003181565,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas mayores con respuesta válida,1,3
+PagoCuidadoExterno,15,0,0.0,64918.0,0.0,9.402160585989035,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas con cuidados de otro hogar,1,3
+ApoyoEnfermeria,14,9,40969.0,64562.0,63.45683219231126,10.862788725212896,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas con necesidad adicional,1,3
+ApoyoOtroHogar,14,9,47304.0,64562.0,73.26910566587156,10.862788725212896,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas con necesidad adicional,1,3
+MayorApoyoHogar,14,6,30993.0,64562.0,48.005018431894925,10.862788725212896,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas con necesidad adicional,1,3
+ResidenciaPermanente,14,2,9028.0,64562.0,13.98345776153155,10.862788725212896,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas con necesidad adicional,1,3
+ResidenciaDia,14,6,18204.0,64562.0,28.196152535547224,10.862788725212896,2022,1,ENASIC,80–89,Hombres,Discapacidad,Personas con necesidad adicional,1,3
+DificultadSevera,111,0,0.0,621334.0,0.0,71.76949714623754,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas mayores con respuesta válida,1,3
+AutocuidadoSevero,111,0,0.0,621334.0,0.0,71.76949714623754,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas mayores con respuesta válida,1,3
+Imposibilidad,111,0,0.0,621334.0,0.0,71.76949714623754,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas mayores con respuesta válida,1,3
+RecibeCuidadoHogar,111,30,152511.0,621334.0,24.545735465949072,71.76949714623754,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas mayores con respuesta válida,1,3
+RecibeCuidadoOtroHogar,111,21,107633.0,621334.0,17.322889138530968,71.76949714623754,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas mayores con respuesta válida,1,3
+RecibeCuidadosHogares,111,43,218950.0,621334.0,35.23869609581964,71.76949714623754,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas mayores con respuesta válida,1,3
+SinCuidadosReportadosHogares,111,68,402384.0,621334.0,64.76130390418035,71.76949714623754,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas mayores con respuesta válida,1,3
+HogarUnipersonal,111,16,82193.0,621334.0,13.228472930823035,71.76949714623754,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas mayores con respuesta válida,1,3
+NecesidadAdicional,111,13,66994.0,621334.0,10.782284568364197,71.76949714623754,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas mayores con respuesta válida,1,3
+NecesidadAdicionalConCuidados,111,6,28866.0,621334.0,4.645810465868599,71.76949714623754,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas mayores con respuesta válida,1,3
+NecesidadAdicionalSinCuidados,111,7,38128.0,621334.0,6.136474102495598,71.76949714623754,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas mayores con respuesta válida,1,3
+PagoCuidadoExterno,20,1,7283.0,105773.0,6.885500080360772,15.602812838594685,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas con cuidados de otro hogar,1,3
+ApoyoEnfermeria,13,8,41592.0,66994.0,62.08317162730991,10.592663206563557,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas con necesidad adicional,1,3
+ApoyoOtroHogar,13,7,37215.0,66994.0,55.54975072394542,10.592663206563557,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas con necesidad adicional,1,3
+MayorApoyoHogar,13,6,36719.0,66994.0,54.80938591515658,10.592663206563557,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas con necesidad adicional,1,3
+ResidenciaPermanente,13,2,11761.0,66994.0,17.555303460011345,10.592663206563557,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas con necesidad adicional,1,3
+ResidenciaDia,13,2,11761.0,66994.0,17.555303460011345,10.592663206563557,2022,1,ENASIC,80–89,Hombres,Personas mayores,Personas con necesidad adicional,1,3
+DificultadSevera,79,78,442231.0,445516.0,99.26265274423365,40.20544886105745,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,3
+AutocuidadoSevero,79,29,162791.0,445516.0,36.53987735569542,40.20544886105745,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,3
+Imposibilidad,79,13,55205.0,445516.0,12.39124969698058,40.20544886105745,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,3
+RecibeCuidadoHogar,79,46,266980.0,445516.0,59.92601836971063,40.20544886105745,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,3
+RecibeCuidadoOtroHogar,79,40,263453.0,445516.0,59.13435207714202,40.20544886105745,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,3
+RecibeCuidadosHogares,79,61,349288.0,445516.0,78.40077572971566,40.20544886105745,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,3
+SinCuidadosReportadosHogares,79,18,96228.0,445516.0,21.599224270284346,40.20544886105745,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,3
+HogarUnipersonal,79,16,78102.0,445516.0,17.53068352202839,40.20544886105745,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,3
+NecesidadAdicional,79,31,224698.0,445516.0,50.435450129737205,40.20544886105745,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,3
+NecesidadAdicionalConCuidados,79,25,181920.0,445516.0,40.83355031020211,40.20544886105745,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,3
+NecesidadAdicionalSinCuidados,79,6,42778.0,445516.0,9.6018998195351,40.20544886105745,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,3
+PagoCuidadoExterno,37,4,34023.0,249221.0,13.651738818157376,19.88379009315346,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas con cuidados de otro hogar,2,3
+ApoyoEnfermeria,31,21,157521.0,224698.0,70.10342771186214,15.261154594511593,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas con necesidad adicional,2,3
+ApoyoOtroHogar,31,21,150227.0,224698.0,66.85729289980328,15.261154594511593,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas con necesidad adicional,2,3
+MayorApoyoHogar,31,17,130469.0,224698.0,58.06415722436336,15.261154594511593,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas con necesidad adicional,2,3
+ResidenciaPermanente,31,5,53744.0,224698.0,23.9183259308049,15.261154594511593,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas con necesidad adicional,2,3
+ResidenciaDia,31,9,77260.0,224698.0,34.383928650900316,15.261154594511593,2022,1,ENASIC,80–89,Mujeres,Discapacidad,Personas con necesidad adicional,2,3
+DificultadSevera,118,0,0.0,794812.0,0.0,72.34564736177279,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,3
+AutocuidadoSevero,118,0,0.0,794812.0,0.0,72.34564736177279,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,3
+Imposibilidad,118,0,0.0,794812.0,0.0,72.34564736177279,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,3
+RecibeCuidadoHogar,118,30,211264.0,794812.0,26.58037372359753,72.34564736177279,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,3
+RecibeCuidadoOtroHogar,118,37,214121.0,794812.0,26.939829796228544,72.34564736177279,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,3
+RecibeCuidadosHogares,118,58,372326.0,794812.0,46.84453682128604,72.34564736177279,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,3
+SinCuidadosReportadosHogares,118,60,422486.0,794812.0,53.15546317871396,72.34564736177279,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,3
+HogarUnipersonal,118,20,136070.0,794812.0,17.119771719601616,72.34564736177279,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,3
+NecesidadAdicional,118,11,42039.0,794812.0,5.289175301832383,72.34564736177279,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,3
+NecesidadAdicionalConCuidados,118,9,30101.0,794812.0,3.787184894037835,72.34564736177279,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,3
+NecesidadAdicionalSinCuidados,118,2,11938.0,794812.0,1.5019904077945476,72.34564736177279,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,3
+PagoCuidadoExterno,37,0,0.0,214121.0,0.0,24.229570623519763,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas con cuidados de otro hogar,2,3
+ApoyoEnfermeria,11,3,16381.0,42039.0,38.96619805418778,8.878399971706115,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas con necesidad adicional,2,3
+ApoyoOtroHogar,11,3,12405.0,42039.0,29.508313708699063,8.878399971706115,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas con necesidad adicional,2,3
+MayorApoyoHogar,11,6,18315.0,42039.0,43.5666880753586,8.878399971706115,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas con necesidad adicional,2,3
+ResidenciaPermanente,11,0,0.0,42039.0,0.0,8.878399971706115,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas con necesidad adicional,2,3
+ResidenciaDia,11,0,0.0,42039.0,0.0,8.878399971706115,2022,1,ENASIC,80–89,Mujeres,Personas mayores,Personas con necesidad adicional,2,3
+DificultadSevera,14,14,86274.0,86274.0,100.0,8.528385048249406,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas mayores con respuesta válida,1,4
+AutocuidadoSevero,14,8,55338.0,86274.0,64.14215174907851,8.528385048249406,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas mayores con respuesta válida,1,4
+Imposibilidad,14,3,8509.0,86274.0,9.862762825416697,8.528385048249406,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas mayores con respuesta válida,1,4
+RecibeCuidadoHogar,14,10,56682.0,86274.0,65.69997913624034,8.528385048249406,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas mayores con respuesta válida,1,4
+RecibeCuidadoOtroHogar,14,6,34107.0,86274.0,39.53334724250644,8.528385048249406,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas mayores con respuesta válida,1,4
+RecibeCuidadosHogares,14,14,86274.0,86274.0,100.0,8.528385048249406,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas mayores con respuesta válida,1,4
+SinCuidadosReportadosHogares,14,0,0.0,86274.0,0.0,8.528385048249406,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas mayores con respuesta válida,1,4
+HogarUnipersonal,14,4,29592.0,86274.0,34.30002086375965,8.528385048249406,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas mayores con respuesta válida,1,4
+NecesidadAdicional,14,5,25802.0,86274.0,29.90704035978394,8.528385048249406,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas mayores con respuesta válida,1,4
+NecesidadAdicionalConCuidados,14,5,25802.0,86274.0,29.90704035978394,8.528385048249406,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas mayores con respuesta válida,1,4
+NecesidadAdicionalSinCuidados,14,0,0.0,86274.0,0.0,8.528385048249406,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas mayores con respuesta válida,1,4
+PagoCuidadoExterno,6,0,0.0,34107.0,0.0,2.5334564059502243,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas con cuidados de otro hogar,1,4
+ApoyoEnfermeria,5,4,15641.0,25802.0,60.619331834741494,3.59721265612346,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas con necesidad adicional,1,4
+ApoyoOtroHogar,5,5,25802.0,25802.0,100.0,3.59721265612346,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas con necesidad adicional,1,4
+MayorApoyoHogar,5,3,18497.0,25802.0,71.68824122161072,3.59721265612346,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas con necesidad adicional,1,4
+ResidenciaPermanente,5,1,2190.0,25802.0,8.487714130687543,3.59721265612346,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas con necesidad adicional,1,4
+ResidenciaDia,5,2,8336.0,25802.0,32.307573056352226,3.59721265612346,2022,1,ENASIC,90+,Hombres,Discapacidad,Personas con necesidad adicional,1,4
+DificultadSevera,15,0,0.0,114486.0,0.0,10.511192084236633,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas mayores con respuesta válida,1,4
+AutocuidadoSevero,15,0,0.0,114486.0,0.0,10.511192084236633,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas mayores con respuesta válida,1,4
+Imposibilidad,15,0,0.0,114486.0,0.0,10.511192084236633,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas mayores con respuesta válida,1,4
+RecibeCuidadoHogar,15,4,46010.0,114486.0,40.18831996925388,10.511192084236633,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas mayores con respuesta válida,1,4
+RecibeCuidadoOtroHogar,15,5,46220.0,114486.0,40.37174851073494,10.511192084236633,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas mayores con respuesta válida,1,4
+RecibeCuidadosHogares,15,7,71584.0,114486.0,62.52642244466572,10.511192084236633,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas mayores con respuesta válida,1,4
+SinCuidadosReportadosHogares,15,8,42902.0,114486.0,37.47357755533427,10.511192084236633,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas mayores con respuesta válida,1,4
+HogarUnipersonal,15,3,17394.0,114486.0,15.193124050102197,10.511192084236633,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas mayores con respuesta válida,1,4
+NecesidadAdicional,15,2,9791.0,114486.0,8.552137379242877,10.511192084236633,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas mayores con respuesta válida,1,4
+NecesidadAdicionalConCuidados,15,0,0.0,114486.0,0.0,10.511192084236633,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas mayores con respuesta válida,1,4
+NecesidadAdicionalSinCuidados,15,2,9791.0,114486.0,8.552137379242877,10.511192084236633,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas mayores con respuesta válida,1,4
+PagoCuidadoExterno,5,0,0.0,46220.0,0.0,3.897304478745402,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas con cuidados de otro hogar,1,4
+ApoyoEnfermeria,2,1,3803.0,9791.0,38.841793483811664,1.905120740489175,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas con necesidad adicional,1,4
+ApoyoOtroHogar,2,0,0.0,9791.0,0.0,1.905120740489175,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas con necesidad adicional,1,4
+MayorApoyoHogar,2,0,0.0,9791.0,0.0,1.905120740489175,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas con necesidad adicional,1,4
+ResidenciaPermanente,2,0,0.0,9791.0,0.0,1.905120740489175,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas con necesidad adicional,1,4
+ResidenciaDia,2,0,0.0,9791.0,0.0,1.905120740489175,2022,1,ENASIC,90+,Hombres,Personas mayores,Personas con necesidad adicional,1,4
+DificultadSevera,30,29,192374.0,198362.0,96.98127665581109,15.275419290068442,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,4
+AutocuidadoSevero,30,14,76251.0,198362.0,38.44032627216906,15.275419290068442,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,4
+Imposibilidad,30,11,53316.0,198362.0,26.878131900263156,15.275419290068442,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,4
+RecibeCuidadoHogar,30,21,131951.0,198362.0,66.52030126737985,15.275419290068442,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,4
+RecibeCuidadoOtroHogar,30,13,61044.0,198362.0,30.774039382543027,15.275419290068442,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,4
+RecibeCuidadosHogares,30,28,172427.0,198362.0,86.92541918310967,15.275419290068442,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,4
+SinCuidadosReportadosHogares,30,2,25935.0,198362.0,13.074580816890332,15.275419290068442,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,4
+HogarUnipersonal,30,5,35570.0,198362.0,17.931861949365302,15.275419290068442,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,4
+NecesidadAdicional,30,11,81992.0,198362.0,41.33452979905425,15.275419290068442,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,4
+NecesidadAdicionalConCuidados,30,10,74409.0,198362.0,37.511720994948625,15.275419290068442,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,4
+NecesidadAdicionalSinCuidados,30,1,7583.0,198362.0,3.822808804105625,15.275419290068442,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas mayores con respuesta válida,2,4
+PagoCuidadoExterno,10,0,0.0,37345.0,0.0,8.31828636894495,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas con cuidados de otro hogar,2,4
+ApoyoEnfermeria,11,6,52087.0,81992.0,63.52692945653234,5.612335972267125,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas con necesidad adicional,2,4
+ApoyoOtroHogar,10,4,41365.0,78622.0,52.61250031797715,5.209860875344102,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas con necesidad adicional,2,4
+MayorApoyoHogar,11,8,64557.0,81992.0,78.7357303151527,5.612335972267125,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas con necesidad adicional,2,4
+ResidenciaPermanente,11,0,0.0,81992.0,0.0,5.612335972267125,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas con necesidad adicional,2,4
+ResidenciaDia,11,1,1216.0,81992.0,1.4830715191726023,5.612335972267125,2022,1,ENASIC,90+,Mujeres,Discapacidad,Personas con necesidad adicional,2,4
+DificultadSevera,16,0,0.0,119736.0,0.0,7.164700227555027,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,4
+AutocuidadoSevero,16,0,0.0,119736.0,0.0,7.164700227555027,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,4
+Imposibilidad,16,0,0.0,119736.0,0.0,7.164700227555027,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,4
+RecibeCuidadoHogar,16,7,27894.0,119736.0,23.29625175385849,7.164700227555027,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,4
+RecibeCuidadoOtroHogar,16,4,17092.0,119736.0,14.274737756397407,7.164700227555027,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,4
+RecibeCuidadosHogares,16,9,37396.0,119736.0,31.232043829758805,7.164700227555027,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,4
+SinCuidadosReportadosHogares,16,7,82340.0,119736.0,68.76795617024119,7.164700227555027,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,4
+HogarUnipersonal,16,3,11947.0,119736.0,9.977784459143448,7.164700227555027,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,4
+NecesidadAdicional,16,1,9667.0,119736.0,8.073595242867643,7.164700227555027,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,4
+NecesidadAdicionalConCuidados,16,1,9667.0,119736.0,8.073595242867643,7.164700227555027,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,4
+NecesidadAdicionalSinCuidados,16,0,0.0,119736.0,0.0,7.164700227555027,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas mayores con respuesta válida,2,4
+PagoCuidadoExterno,4,0,0.0,17092.0,0.0,3.6658259199240115,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas con cuidados de otro hogar,2,4
+ApoyoEnfermeria,1,1,9667.0,9667.0,100.0,1.0,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas con necesidad adicional,2,4
+ApoyoOtroHogar,1,1,9667.0,9667.0,100.0,1.0,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas con necesidad adicional,2,4
+MayorApoyoHogar,1,1,9667.0,9667.0,100.0,1.0,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas con necesidad adicional,2,4
+ResidenciaPermanente,1,0,0.0,9667.0,0.0,1.0,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas con necesidad adicional,2,4
+ResidenciaDia,1,1,9667.0,9667.0,100.0,1.0,2022,1,ENASIC,90+,Mujeres,Personas mayores,Personas con necesidad adicional,2,4
